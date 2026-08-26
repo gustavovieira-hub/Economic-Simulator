@@ -1,0 +1,6 @@
+{
+  "name": "Economic Simulator",
+  "description": "Professional Services Economic Learning Lab — feasible region, economic floors, and revenue requirement calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
